@@ -48,7 +48,7 @@
 		"assetName": "unichain.asset",
 		"dposName": "unichain.dpos",
 		"feeName": "unichain.fee",
-		"systemToken": "ftoken"              // 平台token名称
+		"systemToken": "unitoken"              // 平台token名称
 	},
 	"timestamp": 1555776000000,                  // 创世块启动时间戳
 	"gasLimit": 30000000,                        // 每个区块可消耗的最大gas数
